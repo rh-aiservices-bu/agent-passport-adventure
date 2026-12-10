@@ -146,7 +146,7 @@ function person(x,y,s=1,t=0,clerk=false){
  else{c.strokeStyle=C.ink;c.lineWidth=2;c.strokeRect(-21,-143,18,14);c.strokeRect(3,-143,18,14);line(-3,-138,3,-138,C.ink,2)}
  restore();
 }
-function suitcase(x,y,s=1,t=0){save(x,y,s,Math.sin(t*5)*.025);line(0,-85,0,-60,C.ink,5);rr(-13,-92,26,10,5,C.ink);rr(-32,-62,64,62,12,C.orange,C.ink,3);line(-20,-57,-20,-6,C.gold,3);line(20,-57,20,-6,C.gold,3);rr(-15,-43,30,22,4,C.cream);text('H',0,-32,17,C.ink,800,'center');circ(-21,5,7,C.ink);circ(21,5,7,C.ink);restore()}
+function suitcase(x,y,s=1,t=0){save(x,y,s,Math.sin(t*5)*.025);line(0,-85,0,-60,C.ink,5);rr(-13,-92,26,10,5,C.ink);rr(-32,-62,64,62,12,C.orange,C.ink,3);line(-20,-57,-20,-6,C.gold,3);line(20,-57,20,-6,C.gold,3);rr(-15,-43,30,22,4,C.cream);text('C',0,-32,17,C.ink,800,'center');circ(-21,5,7,C.ink);circ(21,5,7,C.ink);restore()}
 function folder(x,y,w,h,title,color=C.yellow){rr(x,y,w*.42,22,8,color,C.ink,2);rr(x,y+12,w,h-12,9,color,C.ink,2);text(title,x+w/2,y+h*.57,Math.min(24,w/6),C.ink,800,'center')}
 function stamp(t,x,y,labelText,color=C.teal,w=290){if(t<0)return;let p=clamp(t/.3);let scale=1+(1-p)*.8;save(x,y,scale,-.1);c.globalAlpha=p;rr(-w/2,-33,w,66,8,null,color,5);text(labelText,0,0,25,color,800,'center');restore();if(t<.55){let q=t/.55;for(let i=0;i<9;i++){let a=i*Math.PI*2/9;star(x+Math.cos(a)*(80+q*100),y+Math.sin(a)*(35+q*55),4*(1-q),color)}}}
 function passport(x,y,s=1,t=0,photo=false){save(x,y,s);rr(7,8,240,295,16,'rgba(23,56,75,.12)');rr(0,0,240,295,16,photo?C.paper:C.ink,C.ink,3);rr(8,8,224,279,12,null,photo?C.blue:C.gold,2);text('PASSPORT',120,37,24,photo?C.ink:C.yellow,800,'center');
